@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Hapus Berita</h1>
+
+<p>Apakah Anda yakin ingin menghapus berita:</p>
+<strong>{{ berita.judul }}</strong>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Ya, Hapus</button>
+</form>
+{% endblock %}

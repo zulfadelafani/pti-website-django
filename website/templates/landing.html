@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container my-5">
+
+    <div class="text-center mb-5">
+        <h1 class="fw-bold text-primary">
+            Program Studi Pendidikan Teknik Informatika
+        </h1>
+        <h5 class="text-muted">
+            Fakultas Keguruan dan Ilmu Pendidikan <br>
+            Universitas Muhammadiyah Surakarta
+        </h5>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-sm border-0">
+                <div class="card-body p-4">
+
+                    <p class="text-justify">
+                        Program Studi Pendidikan Teknik Informatika (PTI) merupakan
+                        program studi yang berfokus pada pengembangan kompetensi
+                        di bidang teknologi informasi dan pendidikan.
+                        Program studi ini bertujuan menghasilkan lulusan yang
+                        memiliki kemampuan di bidang informatika serta mampu
+                        menerapkan teknologi secara profesional dalam dunia pendidikan.
+                    </p>
+
+                    <div class="text-center mt-4">
+                        <a href="{% url 'about' %}" class="btn btn-outline-primary me-2">
+                            Tentang Prodi
+                        </a>
+                        <a href="{% url 'berita_list' %}" class="btn btn-primary">
+                            Berita Prodi
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+{% endblock %}

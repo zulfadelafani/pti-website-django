@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container my-5" style="max-width: 700px;">
+
+    <h2 class="fw-bold mb-4">Tambah Berita</h2>
+
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <div class="mb-3">
+            <label class="form-label">Judul</label>
+            {{ form.judul }}
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Isi Berita</label>
+            {{ form.isi }}
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Gambar</label>
+            {{ form.gambar }}
+        </div>
+
+        <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-primary">
+                💾 Simpan
+            </button>
+
+            <a href="{% url 'berita_list' %}" class="btn btn-secondary">
+                Batal
+            </a>
+        </div>
+    </form>
+
+</div>
+{% endblock %}

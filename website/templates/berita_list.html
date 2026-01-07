@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="container my-5">
+
+    <div class="d-flex justify-content-between align-items-center">
+    <div>
+        <h2 class="fw-bold">Berita Prodi</h2>
+        <p class="text-muted">
+            Informasi dan kegiatan terbaru Program Studi Pendidikan Teknik Informatika.
+        </p>
+    </div>
+
+    <a href="{% url 'berita_create' %}" class="btn btn-primary">
+        + Tambah Berita
+    </a>
+</div>
+
+
+    <div class="row mt-4">
+        {% for b in berita %}
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+
+                {% if b.gambar %}
+                <img src="{{ b.gambar.url }}" class="card-img-top"
+                     style="height:200px; object-fit:cover;">
+                {% else %}
+                <img src="{% static 'images/default.jpg' %}" class="card-img-top"
+                     style="height:200px; object-fit:cover;">
+                {% endif %}
+
+                <div class="card-body">
+                    <h5 class="card-title">{{ b.judul }}</h5>
+                    <p class="card-text">
+                        {{ b.isi|truncatewords:20 }}
+                    </p>
+                </div>
+
+                <div class="card-footer bg-white border-0">
+                    <a href="{% url 'berita_detail' b.id %}"
+                       class="btn btn-outline-primary w-100">
+                        Baca Selengkapnya
+                    </a>
+                    <small class="text-muted d-block text-center mt-2">
+                        {{ b.tanggal|date:"d M Y" }}
+                    </small>
+                </div>
+
+            </div>
+        </div>
+        {% empty %}
+        <p>Belum ada berita.</p>
+        {% endfor %}
+    </div>
+
+</div>
+{% endblock %}

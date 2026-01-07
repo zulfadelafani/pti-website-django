@@ -1,0 +1,191 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- SECTION PROFIL PRODI -->
+<section class="py-5" style="background:#3a3a8f;">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- VIDEO PROFIL -->
+            <div class="col-md-6 mb-4 mb-md-0">
+                <div class="ratio ratio-16x9 rounded overflow-hidden shadow">
+                    <iframe
+                        src="https://www.youtube.com/embed/6tuvdhtoKyc"
+                        title="Profil Program Studi PTI"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- DESKRIPSI SINGKAT -->
+            <div class="col-md-6 text-white">
+                <h3 class="fw-bold mb-3">Tentang Program Studi</h3>
+
+                <p style="line-height:1.8;">
+                    Program Studi <strong>Pendidikan Teknik Informatika (PTI)</strong>
+                    Universitas Muhammadiyah Surakarta merupakan program studi
+                    yang berfokus pada pengembangan kompetensi calon pendidik
+                    dan tenaga profesional di bidang teknologi informatika
+                    serta pembelajaran berbasis multimedia.
+                </p>
+
+                <p style="line-height:1.8;">
+                    Program studi ini mengintegrasikan keilmuan informatika
+                    dengan ilmu kependidikan untuk menghasilkan lulusan
+                    yang unggul, profesional, serta berlandaskan nilai-nilai Islami.
+                </p>
+
+                <!-- KAPRODI -->
+                <div class="d-flex align-items-center mt-4">
+                    <img src="{% static 'images/kaprodi.jpg' %}"
+                         class="rounded-circle me-3"
+                         width="70" height="70"
+                         style="object-fit:cover;">
+                    <div>
+                        <strong>Sukirman, ST., M.T., Ph.D</strong><br>
+                        <small>Ketua Program Studi</small>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION DESKRIPSI UMUM & VISI -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row justify-content-center">
+
+            <div class="col-md-10">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+
+                        <!-- DESKRIPSI UMUM -->
+                        <h4 class="fw-bold text-primary mb-3">
+                            Deskripsi Umum Program Studi
+                        </h4>
+                        <p style="line-height:1.8;">
+                            Program Studi Pendidikan Teknik Informatika (PTI)
+                            bertujuan untuk menghasilkan lulusan yang memiliki
+                            kompetensi dalam perencanaan, pelaksanaan, dan
+                            penilaian pembelajaran Informatika.
+                            Lulusan dibekali kemampuan pedagogik, profesional,
+                            serta penguasaan teknologi pembelajaran berbasis multimedia
+                            yang relevan dengan kebutuhan pendidikan masa kini.
+                        </p>
+
+                        <!-- VISI -->
+                        <h4 class="fw-bold text-primary mt-4 mb-3">
+                            Visi Program Studi
+                        </h4>
+                        <p style="line-height:1.8;">
+                            Visi Program Studi Pendidikan Teknik Informatika adalah:
+                        </p>
+                        <blockquote class="border-start border-4 ps-3 fst-italic">
+                            “Menghasilkan calon pendidik di bidang teknik informatika
+                            yang unggul dalam perencanaan, pelaksanaan, dan penilaian
+                            pembelajaran Informatika dengan penekanan pada penerapan
+                            teknologi pembelajaran berbasis multimedia yang
+                            berlandaskan nilai-nilai Islami.”
+                        </blockquote>
+
+                        <!-- INFORMASI RELEVAN -->
+                        <h4 class="fw-bold text-primary mt-4 mb-3">
+                            Informasi Relevan
+                        </h4>
+                        <ul>
+                            <li>Berorientasi pada pengembangan pendidikan berbasis teknologi</li>
+                            <li>Mengintegrasikan nilai-nilai keislaman dalam pembelajaran</li>
+                            <li>Mendukung penguasaan multimedia dan teknologi pendidikan</li>
+                            <li>Mempersiapkan lulusan yang adaptif terhadap perkembangan zaman</li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+<!-- SECTION TUJUAN PROGRAM STUDI -->
+<section class="py-5 bg-white">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h3 class="fw-bold text-primary">
+                Tujuan Program Studi
+            </h3>
+            <p class="text-muted">
+                Program Studi Pendidikan Teknik Informatika memiliki tujuan sebagai berikut:
+            </p>
+        </div>
+
+        <div class="row text-center">
+
+{% load static %}
+
+<!-- ================= TUJUAN ================= -->
+<section class="py-5 bg-white">
+    <div class="container">
+
+
+        <div class="row align-items-center">
+
+            <!-- KIRI -->
+            <div class="col-md-4 text-end">
+                <div class="mb-5">
+                    <h5 class="fw-bold text-success">
+                        Pengembangan Akademik
+                    </h5>
+                    <p class="text-muted">
+                        Lulusan Program Studi Pendidikan Teknik Informatika
+                        memiliki kemampuan mengembangkan ilmu pengetahuan,
+                        teknologi, dan pendidikan informatika secara berkelanjutan.
+                    </p>
+                </div>
+
+                <div>
+                    <h5 class="fw-bold text-success">
+                        Keterlibatan Sosial
+                    </h5>
+                    <p class="text-muted">
+                        Lulusan memiliki kepekaan sosial yang tinggi serta
+                        berkontribusi aktif dalam memecahkan permasalahan
+                        di lingkungan sekitar berdasarkan nilai-nilai Islami.
+                    </p>
+                </div>
+            </div>
+
+            <!-- TENGAH (GAMBAR LAMPU) -->
+            <div class="col-md-4 text-center my-4 my-md-0">
+                <img src="{% static 'images/tujuan-lampu.jpg' %}"
+                     class="img-fluid"
+                     alt="Tujuan PTI"
+                     style="max-width:260px;">
+            </div>
+
+            <!-- KANAN -->
+            <div class="col-md-4 text-start">
+                <h5 class="fw-bold text-primary">
+                    Profesionalisme Karir
+                </h5>
+                <p class="text-muted">
+                    Lulusan memiliki karir yang sukses sebagai pendidik
+                    maupun profesional di bidang informatika, produktif,
+                    serta mampu berkolaborasi lintas bidang ilmu.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+        </div>
+    </div>
+</section>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}
